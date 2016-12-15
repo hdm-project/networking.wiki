@@ -1,3 +1,5 @@
+# Please note: This is to be constructed
+
 # Process, Architecture under the Hood
 Basically this is a wrapper for simplepeer creating a star of connections around the "MAIN" (center) with a group ID (GID).  
 
