@@ -1,5 +1,8 @@
 # Please note: This is to be constructed
 
+## Step 1:
+Building the wrapper by building the presenter architecture of our porject
+
 # Process, Architecture under the Hood
 Basically this is a wrapper for [simplepeer](https://github.com/feross/simple-peer) creating a star of connections around the "MAIN" (center) with a group ID (GID).  
 
