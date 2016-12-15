@@ -44,3 +44,6 @@ This represents the usual state of the client
 ### Why do we put all those CIDs in there?
 Simplepeer is designed to create a meshed network. Thus we must consider another peer X, upon sending a message from C to P and vice versa. To not get confused with messages we use the CIDs we have anyhow, so X can simply discard any unrelevant packages (target: not X).  
 Technically when sending from C we would not need "target: CID of P", but it is nice to have to keep our packets of the same structure.
+
+## API
+Yet to be determined, probably gonna run with an event driven thingy
